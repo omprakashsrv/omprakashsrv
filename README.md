@@ -1,6 +1,6 @@
 ## Hi, I'm Omprakash Seervi 👋
 
-**Tech Lead · Backend & Platform Engineering · Java / Kotlin · Distributed Systems · Fintech**
+**Tech Lead · Backend & Platform Engineering · Java / Kotlin · Distributed Systems · Fintech, Retial**
 
 I've spent ~12 years building backend platforms, reusable SDKs and multi-platform products. Today I lead backend architecture for a fintech company in Bengaluru, working on eSign, KYC, document and payments platforms used by enterprise customers. I care about clean architecture, reliability at scale, and developer experience.
 
